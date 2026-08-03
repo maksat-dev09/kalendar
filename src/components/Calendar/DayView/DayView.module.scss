@@ -1,0 +1,151 @@
+.wrapper {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+}
+
+.dayInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dayNum {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: var(--bg-hover);
+}
+
+.today {
+  background: var(--accent-gradient);
+  color: white;
+  box-shadow: 0 4px 14px var(--accent-glow);
+}
+
+.dayName {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.monthYear {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.eventCount {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  background: var(--bg-tertiary);
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.timeCol {
+  border-right: 1px solid var(--border-color);
+}
+
+.timeCell {
+  height: 64px;
+  display: flex;
+  align-items: flex-start;
+  padding: 4px 10px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.timeLabel {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  transform: translateY(-50%);
+  white-space: nowrap;
+}
+
+.eventsCol {
+  position: relative;
+}
+
+.hourRow {
+  height: 64px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.timeIndicator {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.line {
+  flex: 1;
+  height: 2px;
+  background: var(--accent);
+}
+
+.timeNow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+  padding-right: 8px;
+}
+
+.eventWrapper {
+  padding: 2px 8px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 60px 24px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.empty span {
+  font-size: 2rem;
+}

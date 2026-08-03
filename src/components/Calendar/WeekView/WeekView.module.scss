@@ -1,0 +1,135 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.headerRow {
+  display: grid;
+  grid-template-columns: 60px repeat(7, 1fr);
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+}
+
+.timeGutter {
+  border-right: 1px solid var(--border-color);
+}
+
+.dayHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 8px;
+  cursor: pointer;
+  transition: background var(--transition);
+  border-left: 1px solid var(--border-light);
+}
+
+.dayHeader:hover {
+  background: var(--bg-hover);
+}
+
+.todayHeader {
+  background: var(--today-bg);
+}
+
+.dayName {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.dayNum {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.todayNum {
+  background: var(--accent-gradient);
+  color: white;
+  box-shadow: 0 2px 8px var(--accent-glow);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 60px repeat(7, 1fr);
+  overflow-y: auto;
+  max-height: 600px;
+  position: relative;
+}
+
+.timeCol {
+  border-right: 1px solid var(--border-color);
+}
+
+.timeCell {
+  height: 60px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 2px 8px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.timeLabel {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  white-space: nowrap;
+  transform: translateY(-50%);
+}
+
+.dayCol {
+  position: relative;
+  border-left: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+}
+
+.todayCol {
+  background: var(--today-bg);
+}
+
+.hourCell {
+  height: 60px;
+  border-bottom: 1px solid var(--border-light);
+  flex-shrink: 0;
+}
+
+.timeIndicator {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.timeIndicatorDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.timeIndicatorLine {
+  flex: 1;
+  height: 2px;
+  background: var(--accent);
+  opacity: 0.8;
+}

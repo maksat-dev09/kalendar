@@ -1,0 +1,84 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: calc(100vh - 160px);
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filterGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filterSelect {
+  height: 40px;
+  padding: 0 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+
+.filterSelect:hover {
+  border-color: var(--accent);
+}
+
+.filterCheck {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  transition: all var(--transition);
+}
+
+.filterCheck:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.filterCheck input {
+  accent-color: var(--accent);
+}
+
+.clearBtn {
+  height: 38px;
+  padding: 0 14px;
+  font-size: 0.85rem;
+}
+
+.filterResults {
+  padding: 8px 0;
+}
+
+.resultCount {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.calendarBody {
+  flex: 1;
+  min-height: 500px;
+}
+
+.viewWrapper {
+  height: 100%;
+}

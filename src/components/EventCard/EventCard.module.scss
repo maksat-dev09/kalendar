@@ -1,0 +1,44 @@
+.event {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 7px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: white;
+  opacity: 0.95;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  transition: opacity var(--transition), transform var(--transition);
+  min-width: 0;
+}
+
+.event:hover {
+  opacity: 1;
+}
+
+.compact {
+  padding: 2px 6px;
+  font-size: 0.7rem;
+}
+
+.highlighted {
+  box-shadow: 0 0 0 2px white, 0 0 0 4px var(--accent);
+}
+
+.time {
+  font-size: 0.65rem;
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+
+.title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+}

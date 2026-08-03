@@ -1,0 +1,101 @@
+.day {
+  min-height: 100px;
+  padding: 8px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-secondary);
+  cursor: pointer;
+  transition: background var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.day:hover {
+  background: var(--bg-hover);
+}
+
+.otherMonth {
+  opacity: 0.4;
+}
+
+.weekend {
+  background: var(--weekend-bg);
+}
+
+.holiday {
+  background: var(--holiday-bg);
+}
+
+.today {
+  background: var(--today-bg);
+}
+
+.today .dayNumber {
+  background: var(--accent-gradient);
+  color: white;
+  box-shadow: 0 2px 8px var(--accent-glow);
+}
+
+.dayHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.dayNumber {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.holidayLabel {
+  font-size: 0.6rem;
+  color: var(--warning);
+  font-weight: 500;
+  max-width: 60px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.events {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.moreEvents {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  padding: 2px 6px;
+  font-weight: 500;
+}
+
+.dropTarget {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.compact {
+  min-height: 60px;
+  padding: 4px;
+}
+
+@media (max-width: 768px) {
+  .day {
+    min-height: 70px;
+    padding: 4px;
+  }
+
+  .dayNumber {
+    width: 24px;
+    height: 24px;
+    font-size: 0.75rem;
+  }
+}
